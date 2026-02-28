@@ -28,9 +28,7 @@ def generate_mock_db():
 
     data = []
     for i, text in enumerate(fragments, 1):
-        # random 384 dim vector to mimic all-MiniLM-L6-v2
         vec = np.random.rand(384).astype(np.float32)
-        # create the string representation as output by the vector DB
         vec_str = "[" + ", ".join(map(str, vec.tolist())) + "]"
         
         item = {
